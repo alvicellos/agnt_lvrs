@@ -1,0 +1,6 @@
+streamlit
+langchain-groq
+pymarc
+requests
+python-dotenv
+pandas
